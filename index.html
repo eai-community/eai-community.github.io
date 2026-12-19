@@ -8,17 +8,17 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Arial,sans-serif;background:#000;color:white;text-align:center;overflow-x:hidden}
 .stars{position:fixed;top:0;left:0;width:100%;height:100%;background-image:radial-gradient(white 1px,transparent 1px);background-size:40px 40px;opacity:.5;z-index:0}
-header{position:relative;z-index:1;padding:30px 20px 10px}
-.bh-wrap{width:280px;height:280px;margin:10px auto;position:relative;display:flex;align-items:center;justify-content:center}
-.ring{position:absolute;border-radius:50%;border:2px solid transparent}
-.ring1{width:260px;height:260px;border-top-color:#00e5ff;border-right-color:#00e5ff;animation:spin 3s linear infinite;box-shadow:0 0 30px #00e5ff}
-.ring2{width:210px;height:210px;border-bottom-color:#2196f3;border-left-color:#2196f3;animation:spin2 2s linear infinite}
-.ring3{width:160px;height:160px;border-top-color:#00b0ff;animation:spin 1.5s linear infinite;opacity:.7}
-.blackhole{width:110px;height:110px;background:radial-gradient(circle,#000 0%,#000 55%,#001a33 60%,#00e5ff 75%,transparent 80%);border-radius:50%;box-shadow:0 0 40px #00e5ff,0 0 90px #2196f3,0 0 140px #00b0ff;position:relative;z-index:2}
-@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-@keyframes spin2{from{transform:rotate(360deg)}to{transform:rotate(0deg)}}
-h1{font-size:38px;letter-spacing:2px}
+header{position:relative;z-index:1;padding:20px 20px 10px}
+.bh-wrap{width:300px;height:300px;margin:0 auto;position:relative;display:flex;align-items:center;justify-content:center}
+.bh-vertical{position:absolute;width:260px;height:260px;border-radius:50%;border:2px solid rgba(0,229,255,.6);box-shadow:0 0 20px #00e5ff, inset 0 0 30px #00e5ff;transform:rotateX(70deg);opacity:.9}
+.bh-vertical2{position:absolute;width:290px;height:290px;border-radius:50%;border:1px solid rgba(0,229,255,.3);transform:rotateX(70deg);opacity:.5}
+.bh-disk{position:absolute;width:300px;height:55px;border-radius:50%;background:linear-gradient(90deg,transparent,#00e5ff,#fff,#00e5ff,transparent);box-shadow:0 0 20px #00e5ff,0 0 50px #00e5ff;z-index:3}
+.bh-disk2{position:absolute;width:260px;height:30px;border-radius:50%;background:linear-gradient(90deg,transparent,#0099ff,white,#0099ff,transparent);filter:blur(2px);z-index:3}
+.blackhole{width:150px;height:150px;background:#000;border-radius:50%;box-shadow:0 0 0 3px #00e5ff,0 0 40px #00e5ff;position:relative;z-index:2}
+h1{font-size:38px;letter-spacing:2px;margin-top:5px}
 .sub{color:#b3e5fc;margin-top:8px;line-height:1.5}
+.creator{margin-top:10px;font-size:13px;color:#888}
+.creator b{color:#00e5ff}
 .btn{display:inline-block;margin:20px 10px 5px;padding:15px 30px;background:#00e5ff;color:black;text-decoration:none;border-radius:30px;font-weight:bold;font-size:16px;box-shadow:0 0 20px #00e5ff}
 .btn2{background:transparent;color:white;border:1px solid #555;box-shadow:none}
 .card{position:relative;z-index:1;background:rgba(0,229,255,.07);border:1px solid rgba(0,229,255,.25);margin:15px;padding:20px;border-radius:18px;text-align:left}
@@ -27,19 +27,22 @@ h1{font-size:38px;letter-spacing:2px}
 .menu{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:15px}
 .menu a{color:white;text-decoration:none;font-size:13px;border:1px solid #333;padding:8px 14px;border-radius:20px}
 .footer{padding:25px;color:#777;font-size:12px;position:relative;z-index:1}
+.footer b{color:#00e5ff}
 </style>
 </head>
 <body>
 <div class="stars"></div>
 <header>
 <div class="bh-wrap">
-<div class="ring ring1"></div>
-<div class="ring ring2"></div>
-<div class="ring ring3"></div>
+<div class="bh-vertical"></div>
+<div class="bh-vertical2"></div>
 <div class="blackhole"></div>
+<div class="bh-disk"></div>
+<div class="bh-disk2"></div>
 </div>
 <h1>🌌 EAI COMMUNITY</h1>
 <p class="sub">Komunitas Astronomi Indonesia<br>Jelajahi Black Hole & Alam Semesta Bareng</p>
+<p class="creator">Pembuat Komunitas : <b>@vinz_astronomi</b></p>
 <div class="menu">
 <a href="#tentang">Tentang</a>
 <a href="#kegiatan">Kegiatan</a>
@@ -60,9 +63,13 @@ h1{font-size:38px;letter-spacing:2px}
 <h2>💙 Kenapa Astronomi?</h2>
 <p>Karena alam semesta itu luas banget dan penuh misteri. Lebih seru kalo dijelajahin bareng-bareng.</p>
 </div>
+<div class="card">
+<h2>👑 Pembuat Komunitas</h2>
+<p>Dibuat oleh <b style="color:#00e5ff">@vinz_astronomi</b><br>Follow untuk update info astronomi terbaru!</p>
+</div>
 <div style="position:relative;z-index:1;padding:10px">
 <a class="btn" href="https://chat.whatsapp.com/GzBX6iws93TElB2QMX7fp5" target="_blank">MASUK GRUP SEKARANG 🚀</a>
 </div>
-<p class="footer">© 2026 EAI COMMUNITY - Explore The Universe Together</p>
+<p class="footer">© 2026 EAI COMMUNITY - Dibuat oleh <b>@vinz_astronomi</b><br>Explore The Universe Together</p>
 </body>
 </html>
