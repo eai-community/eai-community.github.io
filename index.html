@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EAI Community</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#000;color:white;text-align:center;overflow-x:hidden}
+header{padding:40px 20px}
+.solar{width:300px;height:300px;margin:20px auto;position:relative}
+.sun{width:60px;height:60px;background:yellow;border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 0 40px yellow,0 0 80px orange}
+.orbit{position:absolute;top:50%;left:50%;border:1px solid #333;border-radius:50%;transform:translate(-50%,-50%)}
+.o1{width:100px;height:100px;animation:spin 4s linear infinite}
+.o2{width:150px;height:150px;animation:spin 7s linear infinite}
+.o3{width:200px;height:200px;animation:spin 10s linear infinite}
+.o4{width:260px;height:260px;animation:spin 14s linear infinite}
+.planet{position:absolute;top:0;left:50%;border-radius:50%}
+.p1{width:10px;height:10px;background:#aaa}
+.p2{width:14px;height:14px;background:orange}
+.p3{width:16px;height:16px;background:#2575fc}
+.p4{width:12px;height:12px;background:red}
+@keyframes spin{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+h1{font-size:42px;margin:0}
+.btn{display:inline-block;margin-top:20px;padding:14px 28px;background:white;color:black;text-decoration:none;border-radius:30px;font-weight:bold}
+.card{background:#1e1e1e;margin:20px;padding:20px;border-radius:15px;text-align:left}
+</style>
+</head>
+<body>
+<header>
+<div class="solar">
+<div class="sun"></div>
+<div class="orbit o1"><div class="planet p1"></div></div>
+<div class="orbit o2"><div class="planet p2"></div></div>
+<div class="orbit o3"><div class="planet p3"></div></div>
+<div class="orbit o4"><div class="planet p4"></div></div>
+</div>
+<h1>EAI COMMUNITY</h1>
+<p>Komunitas Anak AI - Belajar, Berkarya, Bertumbuh Bareng</p>
+<a class="btn" href="#">Gabung Komunitas</a>
+</header>
+<div class="card">
+<h2>🔥 Tentang Kami</h2>
+<p>EAI Community adalah tempat ngumpulnya anak-anak yang suka AI, coding, dan bikin karya digital. Dari nol sampai jago, kita belajar bareng.</p>
+</div>
+<div class="card">
+<h2>✨ Yang Kita Lakuin</h2>
+<p>✅ Belajar AI & Coding<br>✅ Bikin Project Bareng<br>✅ Sharing & Ngobrol Santai</p>
+</div>
+<p style="padding:20px;color:#888">© 2026 EAI Community</p>
+</body>
+</html>
