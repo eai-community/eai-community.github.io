@@ -3,49 +3,66 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EAI Community</title>
+<title>EAI COMMUNITY - Komunitas Astronomi</title>
 <style>
-body{margin:0;font-family:Arial,sans-serif;background:#000;color:white;text-align:center;overflow-x:hidden}
-header{padding:40px 20px}
-.solar{width:300px;height:300px;margin:20px auto;position:relative}
-.sun{width:60px;height:60px;background:yellow;border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);box-shadow:0 0 40px yellow,0 0 80px orange}
-.orbit{position:absolute;top:50%;left:50%;border:1px solid #333;border-radius:50%;transform:translate(-50%,-50%)}
-.o1{width:100px;height:100px;animation:spin 4s linear infinite}
-.o2{width:150px;height:150px;animation:spin 7s linear infinite}
-.o3{width:200px;height:200px;animation:spin 10s linear infinite}
-.o4{width:260px;height:260px;animation:spin 14s linear infinite}
-.planet{position:absolute;top:0;left:50%;border-radius:50%}
-.p1{width:10px;height:10px;background:#aaa}
-.p2{width:14px;height:14px;background:orange}
-.p3{width:16px;height:16px;background:#2575fc}
-.p4{width:12px;height:12px;background:red}
-@keyframes spin{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
-h1{font-size:42px;margin:0}
-.btn{display:inline-block;margin-top:20px;padding:14px 28px;background:white;color:black;text-decoration:none;border-radius:30px;font-weight:bold}
-.card{background:#1e1e1e;margin:20px;padding:20px;border-radius:15px;text-align:left}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#000;color:white;text-align:center;overflow-x:hidden}
+.stars{position:fixed;top:0;left:0;width:100%;height:100%;background-image:radial-gradient(white 1px,transparent 1px);background-size:40px 40px;opacity:.5;z-index:0}
+header{position:relative;z-index:1;padding:30px 20px 10px}
+.bh-wrap{width:280px;height:280px;margin:10px auto;position:relative;display:flex;align-items:center;justify-content:center}
+.ring{position:absolute;border-radius:50%;border:2px solid transparent}
+.ring1{width:260px;height:260px;border-top-color:#00e5ff;border-right-color:#00e5ff;animation:spin 3s linear infinite;box-shadow:0 0 30px #00e5ff}
+.ring2{width:210px;height:210px;border-bottom-color:#2196f3;border-left-color:#2196f3;animation:spin2 2s linear infinite}
+.ring3{width:160px;height:160px;border-top-color:#00b0ff;animation:spin 1.5s linear infinite;opacity:.7}
+.blackhole{width:110px;height:110px;background:radial-gradient(circle,#000 0%,#000 55%,#001a33 60%,#00e5ff 75%,transparent 80%);border-radius:50%;box-shadow:0 0 40px #00e5ff,0 0 90px #2196f3,0 0 140px #00b0ff;position:relative;z-index:2}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes spin2{from{transform:rotate(360deg)}to{transform:rotate(0deg)}}
+h1{font-size:38px;letter-spacing:2px}
+.sub{color:#b3e5fc;margin-top:8px;line-height:1.5}
+.btn{display:inline-block;margin:20px 10px 5px;padding:15px 30px;background:#00e5ff;color:black;text-decoration:none;border-radius:30px;font-weight:bold;font-size:16px;box-shadow:0 0 20px #00e5ff}
+.btn2{background:transparent;color:white;border:1px solid #555;box-shadow:none}
+.card{position:relative;z-index:1;background:rgba(0,229,255,.07);border:1px solid rgba(0,229,255,.25);margin:15px;padding:20px;border-radius:18px;text-align:left}
+.card h2{margin-bottom:8px}
+.card p{color:#ddd;line-height:1.6;font-size:14px}
+.menu{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:15px}
+.menu a{color:white;text-decoration:none;font-size:13px;border:1px solid #333;padding:8px 14px;border-radius:20px}
+.footer{padding:25px;color:#777;font-size:12px;position:relative;z-index:1}
 </style>
 </head>
 <body>
+<div class="stars"></div>
 <header>
-<div class="solar">
-<div class="sun"></div>
-<div class="orbit o1"><div class="planet p1"></div></div>
-<div class="orbit o2"><div class="planet p2"></div></div>
-<div class="orbit o3"><div class="planet p3"></div></div>
-<div class="orbit o4"><div class="planet p4"></div></div>
+<div class="bh-wrap">
+<div class="ring ring1"></div>
+<div class="ring ring2"></div>
+<div class="ring ring3"></div>
+<div class="blackhole"></div>
 </div>
-<h1>EAI COMMUNITY</h1>
-<p>Komunitas Anak AI - Belajar, Berkarya, Bertumbuh Bareng</p>
-<a class="btn" href="#">Gabung Komunitas</a>
+<h1>🌌 EAI COMMUNITY</h1>
+<p class="sub">Komunitas Astronomi Indonesia<br>Jelajahi Black Hole & Alam Semesta Bareng</p>
+<div class="menu">
+<a href="#tentang">Tentang</a>
+<a href="#kegiatan">Kegiatan</a>
+<a href="#kenapa">Kenapa Kami</a>
+</div>
+<a class="btn" href="https://chat.whatsapp.com/GzBX6iws93TElB2QMX7fp5" target="_blank">🚀 GABUNG KOMUNITAS</a><br>
+<a class="btn btn2" href="#tentang">Lihat Dulu ⬇️</a>
 </header>
-<div class="card">
-<h2>🔥 Tentang Kami</h2>
-<p>EAI Community adalah tempat ngumpulnya anak-anak yang suka AI, coding, dan bikin karya digital. Dari nol sampai jago, kita belajar bareng.</p>
+<div class="card" id="tentang">
+<h2>🕳️ Tentang Kami</h2>
+<p>EAI Community adalah rumah buat anak-anak yang suka langit malam, black hole, bintang, galaksi, dan misteri alam semesta.</p>
 </div>
-<div class="card">
-<h2>✨ Yang Kita Lakuin</h2>
-<p>✅ Belajar AI & Coding<br>✅ Bikin Project Bareng<br>✅ Sharing & Ngobrol Santai</p>
+<div class="card" id="kegiatan">
+<h2>✨ Kegiatan Kita</h2>
+<p>🌙 Nobar Fenomena Langit<br>🕳️ Belajar Black Hole & Galaksi<br>🔭 Sharing Foto Langit Malam<br>💬 Diskusi & Ngobrol Santai</p>
 </div>
-<p style="padding:20px;color:#888">© 2026 EAI Community</p>
+<div class="card" id="kenapa">
+<h2>💙 Kenapa Astronomi?</h2>
+<p>Karena alam semesta itu luas banget dan penuh misteri. Lebih seru kalo dijelajahin bareng-bareng.</p>
+</div>
+<div style="position:relative;z-index:1;padding:10px">
+<a class="btn" href="https://chat.whatsapp.com/GzBX6iws93TElB2QMX7fp5" target="_blank">MASUK GRUP SEKARANG 🚀</a>
+</div>
+<p class="footer">© 2026 EAI COMMUNITY - Explore The Universe Together</p>
 </body>
 </html>
